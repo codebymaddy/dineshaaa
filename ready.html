@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ready Dineshaaa? 💗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="welcome-card">
+
+        <h1>Oiii Dineshaaa! 🫣</h1>
+
+        <h2>Are you ready for the surprise? 👀💗</h2>
+
+        <p>A little something made specially for you!</p>
+
+        <div id="reaction">🥺👉👈</div>
+
+        <button class="start-button"
+            onclick="window.location.href='memories.html'">
+            YESSS! 💗
+        </button>
+
+        <button class="no-button" onclick="notReady()">
+            NO 🙄
+        </button>
+
+    </div>
+
+    <script>
+        function notReady() {
+            document.getElementById("reaction").innerHTML =
+            "😤💢<p>How dare U click Noo😩?! Better Click yes!🔪 </p>";
+        }
+    </script>
+
+</body>
+</html>

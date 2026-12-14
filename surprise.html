@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Birthday Surprise!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="surprise-page">
+
+    <div class="surprise-card">
+
+        <h1>A Little Birthday Magic!</h1>
+        <h2>Something special is waiting for you...</h2>
+
+        <div class="cake">🎂</div>
+
+        <p id="birthday-message">
+            Ready for your little surprise?
+        </p>
+
+        <button class="celebrate-button" onclick="celebrate()">
+            Click for a Surprise!
+        </button>
+
+        <div id="celebration" class="hidden">
+            <h1>Happiest Birthday, Dineshaaa! 🎉</h1>
+            <p>Wishing you endless happiness and success!
+                Un lyf la nee aasai patta ellamey nadakanum sirrr!!!
+                One day u will be on the receiving side
+            </p>
+            <div class="confetti">🎊 🎉 ✨ 🎈 🎊</div>
+        </div>
+
+        <a href="final.html" class="start-button">
+            Continue to the Final Page
+        </a>
+
+    </div>
+
+    <script>
+        function celebrate() {
+            document.getElementById("birthday-message").innerHTML =
+                "Make a wish! You deserve all the happiness!";
+
+            document.getElementById("celebration").classList.remove("hidden");
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,755 @@
+
+/* =================================
+   GENERAL PAGE STYLING
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f8eee8;
+    font-family: Georgia, serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    min-height: 100vh;
+    margin: 0;
+}
+
+
+/* =================================
+   WELCOME & MEMORIES PAGE
+================================= */
+
+.welcome-card {
+    background-color: #ffffff;
+
+    width: 70%;
+    max-width: 600px;
+
+    padding: 45px;
+    margin: 40px auto;
+
+    text-align: center;
+    border-radius: 20px;
+
+    box-shadow: 0 5px 20px #d8c5ba;
+}
+
+h1 {
+    color: #795548;
+    font-size: 40px;
+}
+
+h2 {
+    color: #a47c70;
+    font-size: 23px;
+}
+
+p {
+    color: #777777;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+/* Buttons */
+
+.start-button {
+    display: inline-block;
+
+    background-color: #a47c70;
+    color: white;
+
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.start-button:hover {
+    background-color: #795548;
+    transform: scale(1.05);
+}
+
+
+/* Memories image */
+
+.friendship-image {
+    display: block;
+
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+
+    margin: 25px auto;
+    border-radius: 18px;
+
+    box-shadow: 0 5px 18px #d8c5ba;
+    transition: transform 0.3s ease;
+}
+
+.friendship-image:hover {
+    transform: scale(1.03);
+}
+
+.welcome-card p {
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+.welcome-card h1 {
+    margin-bottom: 15px;
+}
+
+.welcome-card h2 {
+    margin-bottom: 20px;
+}
+
+
+/* =================================
+   APPRECIATION PAGE
+================================= */
+
+.appreciation-item {
+    background-color: #f8eee8;
+
+    padding: 18px;
+    margin: 18px 0;
+
+    border-radius: 12px;
+    text-align: left;
+}
+
+.appreciation-item h3 {
+    color: #795548;
+    margin-bottom: 8px;
+}
+
+.appreciation-item p {
+    color: #777777;
+    font-size: 16px;
+    margin: 0;
+}
+
+
+/* =================================
+   LETTER PAGE
+================================= */
+
+.letter-content {
+    text-align: left;
+    line-height: 1.8;
+    margin-top: 25px;
+}
+
+.letter-content p {
+    margin-bottom: 20px;
+    font-size: 17px;
+}
+
+
+/* Coffee brown letter highlights */
+
+.important {
+    color: #795548;
+    font-weight: bold;
+}
+
+.special {
+    color: #6d4c41;
+    font-weight: bold;
+}
+
+.promise {
+    color: #4e342e;
+    font-weight: bold;
+
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    text-underline-offset: 4px;
+}
+
+.funny {
+    color: #8d6e63;
+    font-weight: bold;
+}
+
+.highlight {
+    background-color: #f0e2d5;
+    color: #6d4c41;
+
+    font-weight: bold;
+    padding: 2px 5px;
+
+    border-radius: 5px;
+}
+
+
+/* =================================
+   SURPRISE PAGE
+================================= */
+
+.surprise-page {
+    background: linear-gradient(
+        135deg,
+        #f8eee8,
+        #ead8c9,
+        #d7bda9
+    );
+}
+
+.surprise-card {
+    width: 75%;
+    max-width: 700px;
+
+    padding: 45px;
+    margin: 40px auto;
+
+    background: #fffaf5;
+    border: 2px solid #d8c5ba;
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow: 0 12px 35px rgba(78, 52, 46, 0.18);
+}
+
+.surprise-card h1 {
+    color: #795548;
+}
+
+.surprise-card h2 {
+    color: #a47c70;
+    font-style: italic;
+}
+
+
+/* Cake animation */
+
+.cake {
+    font-size: 100px;
+    margin: 25px 0;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+
+/* Celebration button */
+
+.celebrate-button {
+    background: linear-gradient(
+        135deg,
+        #a47c70,
+        #795548
+    );
+
+    color: white;
+    border: none;
+
+    padding: 14px 28px;
+    border-radius: 25px;
+
+    font-size: 16px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.celebrate-button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 15px #c8a990;
+}
+
+
+/* Celebration animation */
+
+.hidden {
+    display: none;
+}
+
+#celebration {
+    margin: 25px 0;
+    animation: appear 1s ease;
+}
+
+.confetti {
+    font-size: 30px;
+    margin: 20px;
+    animation: bounce 1s infinite;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.surprise-card .start-button {
+    display: inline-block;
+    margin-top: 25px;
+}
+
+
+/* =================================
+   FINAL BIRTHDAY PAGE
+================================= */
+
+.final-page {
+    background: linear-gradient(
+        135deg,
+        #f8eee8,
+        #ead8c9,
+        #d7bda9
+    );
+}
+
+.final-card {
+    width: 75%;
+    max-width: 750px;
+
+    padding: 55px 40px;
+    margin: 40px auto;
+
+    text-align: center;
+
+    background: #fffaf5;
+    border: 2px solid #d8c5ba;
+    border-radius: 30px;
+
+    box-shadow: 0 15px 40px rgba(78, 52, 46, 0.2);
+
+    animation: finalAppear 1.2s ease;
+}
+
+.final-card h1 {
+    color: #795548;
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.final-card h2 {
+    color: #a47c70;
+    font-size: 30px;
+}
+
+
+/* Birthday icon */
+
+.birthday-icon {
+    font-size: 90px;
+    margin: 25px 0;
+    animation: birthdayBounce 2s infinite;
+}
+
+
+/* Final message */
+
+.final-message {
+    color: #69565a;
+    font-size: 18px;
+    line-height: 1.9;
+
+    max-width: 550px;
+    margin: 20px auto;
+}
+
+.friendship-quote {
+    color: #795548;
+    font-style: italic;
+    font-size: 19px;
+    line-height: 1.8;
+
+    margin: 30px auto;
+    padding: 20px;
+
+    border-top: 1px dashed #c8a990;
+    border-bottom: 1px dashed #c8a990;
+}
+
+.final-decoration {
+    font-size: 25px;
+    margin: 25px 0;
+}
+
+.final-card h3 {
+    color: #795548;
+}
+
+.signature {
+    color: #8d6e63;
+    font-style: italic;
+    font-size: 17px;
+    margin-top: 20px;
+}
+
+.stars {
+    font-size: 28px;
+    animation: sparkle 2s infinite;
+}
+
+
+/* Final page animations */
+
+@keyframes birthdayBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes sparkle {
+    50% {
+        opacity: 0.5;
+        transform: scale(1.15);
+    }
+}
+
+@keyframes finalAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =================================
+   FEEDBACK PAGE
+================================= */
+
+.feedback-page {
+    background: linear-gradient(
+        135deg,
+        #f8eee8,
+        #ead8c9
+    );
+
+    padding: 30px 15px;
+}
+
+.feedback-container {
+    width: 100%;
+    max-width: 750px;
+
+    margin: 0 auto;
+    padding: 30px;
+
+    background: #fffaf5;
+    border: 2px dashed #c8a990;
+    border-radius: 25px;
+
+    text-align: center;
+}
+
+.feedback-container h1 {
+    color: #795548;
+}
+
+.feedback-container p {
+    color: #755e52;
+    line-height: 1.8;
+}
+
+.feedback-container iframe {
+    display: block;
+
+    width: 100%;
+    min-height: 1200px;
+
+    border: none;
+    border-radius: 12px;
+}
+
+
+/* Feedback button */
+
+.feedback-button {
+    display: block;
+
+    width: fit-content;
+    margin: 35px auto 10px;
+    padding: 14px 30px;
+
+    background: linear-gradient(
+        135deg,
+        #a47c70,
+        #795548
+    );
+
+    color: white;
+    text-decoration: none;
+
+    border-radius: 30px;
+    font-weight: bold;
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+.feedback-button:hover {
+    transform: translateY(-4px);
+    background: #4e342e;
+}
+
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 600px) {
+
+    .welcome-card {
+        width: 85%;
+        padding: 25px;
+    }
+
+    .friendship-image {
+        max-width: 100%;
+    }
+
+    .welcome-card h1 {
+        font-size: 30px;
+    }
+
+    .welcome-card h2 {
+        font-size: 19px;
+    }
+
+    .surprise-card {
+        width: 88%;
+        padding: 25px 18px;
+    }
+
+    .cake {
+        font-size: 75px;
+    }
+
+    .final-card {
+        width: 88%;
+        padding: 35px 20px;
+    }
+
+    .final-card h1 {
+        font-size: 32px;
+    }
+
+    .final-card h2 {
+        font-size: 24px;
+    }
+
+    .birthday-icon {
+        font-size: 70px;
+    }
+
+    .feedback-container {
+        padding: 20px 12px;
+    }
+
+    .feedback-container h1 {
+        font-size: 28px;
+    }
+
+    .feedback-container iframe {
+        min-height: 1200px;
+    }
+}
+
+
+/* =================================
+   DINESH PHOTO
+================================= */
+
+.dinesh-photo {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+
+    border-radius: 50%;
+    border: 5px solid white;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+
+    margin: 15px auto 25px;
+    display: block;
+}
+
+
+/* =================================
+   MIDNIGHT NOTE
+================================= */
+
+.midnight-note {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #795548;
+
+    background: #f8eee8;
+    padding: 18px;
+
+    border-radius: 15px;
+    margin: 20px 0;
+
+    text-align: center;
+    border: 1px solid #d8c5ba;
+}
+
+/* Ready page */
+
+#reaction {
+    font-size: 45px;
+    margin: 25px 0;
+    transition: 0.3s ease;
+}
+
+/* YES button */
+.start-button {
+    display: inline-block;
+    background: #e88da9;
+    color: white;
+    padding: 13px 28px;
+    border: none;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.start-button:hover {
+    transform: scale(1.1);
+    background: #d96d91;
+    box-shadow: 0 5px 15px #e88da966;
+}
+
+/* NO button */
+.no-button {
+    background: #f5d5df;
+    color: #9b4563;
+    padding: 13px 28px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s ease;
+}
+
+.no-button:hover {
+    transform: scale(1.1);
+    background: #f0b5c9;
+}
+
+.no-button:active,
+.start-button:active {
+    transform: scale(0.95);
+}
+
+/* Cute reaction animation */
+@keyframes pop {
+    0% { transform: scale(0.5); }
+    70% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+#reaction {
+    animation: pop 0.5s ease;
+}
+
+/* CHOCOLATE THEME - READY PAGE */
+
+#reaction {
+    font-size: 48px;
+    margin: 25px 0;
+    transition: 0.3s ease;
+}
+
+/* YES BUTTON */
+.start-button {
+    display: inline-block;
+    background: #6F4E37;
+    color: #FFF8ED;
+    padding: 13px 30px;
+    border: 2px solid #6F4E37;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.start-button:hover {
+    background: #3E2723;
+    border-color: #3E2723;
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px #6F4E3766;
+}
+
+/* NO BUTTON */
+.no-button {
+    background: #E8D5C0;
+    color: #4B3025;
+    padding: 13px 30px;
+    border: 2px solid #B08968;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 10px;
+    transition: all 0.3s ease;
+}
+
+.no-button:hover {
+    background: #C8A27A;
+    color: #FFFFFF;
+    transform: translateY(-4px);
+}
+
+/* BUTTON CLICK EFFECT */
+.no-button:active,
+.start-button:active {
+    transform: scale(0.94);
+}
+
+/* REACTION ANIMATION */
+@keyframes pop {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    70% {
+        transform: scale(1.2);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+    }
+}
